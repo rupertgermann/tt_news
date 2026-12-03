@@ -4,7 +4,7 @@
 
 Extension Key: <strong>tt_news</strong>
 
-Copyright 2009, Rupert Germann, &lt;rupi@gmx.li&gt;
+Copyright 2009, Rupert Germann, &lt;rg@pick2.de&gt;
 
 This document is published under the Open Content License
 
