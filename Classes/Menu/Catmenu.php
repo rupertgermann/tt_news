@@ -5,7 +5,7 @@ namespace RG\TtNews\Menu;
 /***************************************************************
  *  Copyright notice
  *
- *  (c) 2005-2024 Rupert Germann <rupi@gmx.li>
+ *  (c) 2005-2024 Rupert Germann <rg@pick2.de>
  *  All rights reserved
  *
  *  This script is part of the TYPO3 project. The TYPO3 project is
@@ -39,7 +39,7 @@ use TYPO3\CMS\Frontend\ContentObject\ContentObjectRenderer;
 /**
  * renders the tt_news CATMENU content element
  *
- * @author Rupert Germann <rupi@gmx.li>
+ * @author Rupert Germann <rg@pick2.de>
  */
 class Catmenu
 {
