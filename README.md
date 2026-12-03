@@ -4,6 +4,16 @@ TYPO3 Extension - News
 
 Website news with front page teasers and article handling inside.
 
+## Documentation
+
+**Using TYPO3 v14?** The [v14 guide](Documentation/Guide-v14.md) walks you through installation, publishing your first article, and setting up list and detail pages.
+
+The historical documents are available in full, with their original screenshots and examples.
+
+| [Original tt_news manual](Documentation/Manual.md) | [Original tt_news 3.0 changes](Documentation/Changes-3.0.md) |
+| --- | --- |
+| [![Open the original tt_news manual](Documentation/Original/manual-images/thumbnail.png)](Documentation/Manual.md) | [![Open the original 3.0 supplement](Documentation/Original/changes-images/thumbnail.png)](Documentation/Changes-3.0.md) |
+
 ### AKA: **"the generic record handler"**
 
 #### Version 14.0.0
