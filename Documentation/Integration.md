@@ -1,6 +1,6 @@
 # Integrating tt_news into a site
 
-These examples assume that the site includes **News Settings**. They use page 101 for the news list, page 102 for article details and folder 100 for records. Substitute your own UIDs. Put TypoScript **constants** and **setup** in their respective sections. Page TSconfig and site YAML have separate examples below. For the editor's workflow and the full settings reference, see the [manual](Manual.md) and [configuration reference](Configuration.md).
+These examples assume that the site includes **News Settings**. They use page 101 for the news list, page 102 for article details and folder 100 for records. Substitute your own UIDs. Put TypoScript **constants** and **setup** in their respective sections. Page TSconfig and site YAML have separate examples below. For the editor's workflow and the full settings reference, see the [v14 guide](Guide-v14.md) and [configuration reference](Configuration.md).
 
 ## Set the list and detail destinations
 

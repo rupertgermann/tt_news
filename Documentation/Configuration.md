@@ -248,4 +248,4 @@ plugin.tt_news {
 - Choose the most recent article on a detail page's first visit, or supply a fixed default article. [Default article UID](Integration.md#open-a-detail-page-on-the-newest-article-by-default)
 - Change the headline markup, use an alternate detail subpart, or adjust only the teaser and body wrappers. [Restyling articles](Integration.md#marker-html)
 
-The [editor manual](Manual.md) explains the corresponding content element fields. The [3.0 changes](Changes-3.0.md) cover historical configuration examples.
+The [v14 guide](Guide-v14.md) explains the corresponding content element fields. For historical configuration examples, see the [original tt_news 3.0 supplement](Changes-3.0.md) and the [guide to the 3.0 changes](Changes-3.0-explained.md).
