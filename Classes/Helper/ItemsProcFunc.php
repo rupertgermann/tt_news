@@ -6,7 +6,7 @@ namespace RG\TtNews\Helper;
  *  Copyright notice
  *
  *  (c) 2004 Mathias Bolt Lesniak <mathias@lilio.com>
- *  (c) 2005-2024 Rupert Germann <rupi@gmx.li>
+ *  (c) 2005-2024 Rupert Germann <rg@pick2.de>
  *  All rights reserved
  *
  *  This script is part of the TYPO3 project. The TYPO3 project is
@@ -34,14 +34,14 @@ namespace RG\TtNews\Helper;
  * $Id$
  *
  * @author    Mathias Bolt Lesniak <mathias@lilio.com>
- * @author    Rupert Germann <rupi@gmx.li>
+ * @author    Rupert Germann <rg@pick2.de>
  */
 
 /**
  * 'itemsProcFunc' for the 'tt_news' extension.
  *
  * @author     Mathias Bolt Lesniak <mathias@lilio.com>
- * @author     Rupert Germann <rupi@gmx.li>
+ * @author     Rupert Germann <rg@pick2.de>
  */
 class ItemsProcFunc
 {
