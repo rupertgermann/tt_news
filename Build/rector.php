@@ -5,7 +5,6 @@ declare(strict_types=1);
 // Src: https://github.com/sabbelasichon/typo3-rector/blob/main/templates/rector.php.dist
 
 use Rector\Config\RectorConfig;
-use Rector\Set\ValueObject\LevelSetList;
 use Rector\Set\ValueObject\SetList;
 use Rector\TypeDeclaration\Rector\ClassMethod\AddVoidReturnTypeWhereNoReturnRector;
 use Rector\ValueObject\PhpVersion;
@@ -19,10 +18,10 @@ return RectorConfig::configure()
         __DIR__ . '/../ext_localconf.php',
     ])
     ->withPhpVersion(PhpVersion::PHP_83)
+    ->withPhpSets()
     ->withSets([
         // Rector rules
         SetList::CODE_QUALITY,
-        LevelSetList::UP_TO_PHP_83,
 
         Typo3SetList::CODE_QUALITY,
         Typo3SetList::GENERAL,

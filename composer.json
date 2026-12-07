@@ -39,7 +39,7 @@
     },
     "require-dev": {
         "helhum/typo3-console": "^9.0",
-        "ssch/typo3-rector": "^3.17",
+        "ssch/typo3-rector": "^3.18",
         "typo3/coding-standards": "^0.9",
         "typo3/cms-info": "^14.3",
         "typo3/cms-reports": "^14.3",
