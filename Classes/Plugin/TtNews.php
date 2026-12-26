@@ -2720,7 +2720,7 @@ class TtNews extends AbstractPlugin
             $imgsAltTexts = [];
             $imgsTitleTexts = [];
 
-            if (MathUtility::canBeInterpretedAsInteger($row['image'])) {
+            if (MathUtility::canBeInterpretedAsInteger($row['image'] ?? '')) {
                 // seems that tt_news images have been migrated to FAL
                 $imgPath = '';
                 $fileRepository = GeneralUtility::makeInstance(FileRepository::class);
@@ -2744,7 +2744,7 @@ class TtNews extends AbstractPlugin
             $imageNum = $lConf['imageCount'] ?? 1;
             $imageNum = MathUtility::forceIntegerInRange($imageNum, 0, 100);
             $theImgCode = '';
-            $imgs = GeneralUtility::trimExplode(',', $row['image'], 1);
+            $imgs = GeneralUtility::trimExplode(',', $row['image'] ?? '', true);
 
             reset($imgs);
 
@@ -4213,7 +4213,7 @@ class TtNews extends AbstractPlugin
         // categoryModes are: 0=display all categories, 1=display selected categories, -1=display deselected categories
         $categoryMode = $this->pi_getFFvalue($this->cObj->data['pi_flexform'] ?? null, 'categoryMode', 'sDEF');
 
-        $this->config['categoryMode'] = $categoryMode ?: (int)($this->conf['categoryMode']);
+        $this->config['categoryMode'] = $categoryMode ?: (int)($this->conf['categoryMode'] ?? 0);
         // catselection holds only the uids of the categories selected by GETvars
         if ($this->piVars['cat'] ?? false) {
             // catselection holds only the uids of the categories selected by GETvars
@@ -4231,7 +4231,7 @@ class TtNews extends AbstractPlugin
         }
         $catExclusive = $this->pi_getFFvalue($this->cObj->data['pi_flexform'] ?? null, 'categorySelection', 'sDEF');
         $catExclusive = $catExclusive ?: trim((string)$this->cObj->stdWrap(
-            $this->conf['categorySelection'],
+            $this->conf['categorySelection'] ?? '',
             $this->conf['categorySelection.'] ?? false
         ));
         // ignore cat selection if categoryMode isn't set
