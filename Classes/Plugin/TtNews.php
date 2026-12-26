@@ -2758,7 +2758,7 @@ class TtNews extends AbstractPlugin
             $markerArray = $this->userProcess('imageMarkerFunc', [$markerArray, $lConf]);
         } else {
             $imgPath = 'uploads/pics/';
-            if (MathUtility::canBeInterpretedAsInteger($row['image'])) {
+            if (MathUtility::canBeInterpretedAsInteger($row['image'] ?? '')) {
                 // seems that tt_news images have been migrated to FAL
                 $imgPath = '';
                 $fileRepository = GeneralUtility::makeInstance(FileRepository::class);
@@ -2789,9 +2789,9 @@ class TtNews extends AbstractPlugin
             $imageNum = MathUtility::forceIntegerInRange($imageNum, 0, 100);
             $theImgCode = '';
             $imgs = GeneralUtility::trimExplode(',', $row['image'] ?? '', true);
-            $imgsCaptions = explode(chr(10), (string)$row['imagecaption'] ?? '');
-            $imgsAltTexts = explode(chr(10), (string)$row['imagealttext'] ?? '');
-            $imgsTitleTexts = explode(chr(10), (string)$row['imagetitletext'] ?? '');
+            $imgsCaptions = explode(chr(10), (string)($row['imagecaption'] ?? ''));
+            $imgsAltTexts = explode(chr(10), (string)($row['imagealttext'] ?? ''));
+            $imgsTitleTexts = explode(chr(10), (string)($row['imagetitletext'] ?? ''));
 
             reset($imgs);
 
