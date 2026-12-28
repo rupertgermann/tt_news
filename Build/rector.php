@@ -34,4 +34,6 @@ return RectorConfig::configure()
     ->withSkip([
         Ssch\TYPO3Rector\TYPO313\v4\MigratePluginContentElementAndPluginSubtypesRector::class, // already done
         Ssch\TYPO3Rector\CodeQuality\General\GeneralUtilityMakeInstanceToConstructorPropertyRector::class, // breaking changes
+        Rector\CodeQuality\Rector\Expression\InlineIfToExplicitIfRector::class, // not compatible with TYPO3 coding guidelines
+        \Ssch\TYPO3Rector\Notifications\Christmas2026::class,
     ]);

@@ -5,9 +5,7 @@ declare(strict_types=1);
 use TYPO3\CMS\Core\Schema\Struct\SelectItem;
 use TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
 
-if (!defined('TYPO3')) {
-    die();
-}
+defined('TYPO3') || die();
 
 // Add tt_news as a new content element type (CType)
 ExtensionManagementUtility::addPlugin(

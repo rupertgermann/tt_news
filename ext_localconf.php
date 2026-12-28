@@ -9,9 +9,7 @@ use TYPO3\CMS\Core\Cache\Backend\Typo3DatabaseBackend;
 use TYPO3\CMS\Core\Cache\Frontend\VariableFrontend;
 use TYPO3\CMS\Core\Utility\ExtensionManagementUtility;
 
-if (!defined('TYPO3')) {
-    die();
-}
+defined('TYPO3') || die();
 
 $boot = function () {
     /**

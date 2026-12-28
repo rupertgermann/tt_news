@@ -2,9 +2,7 @@
 
 declare(strict_types=1);
 
-if (!defined('TYPO3')) {
-    die();
-}
+defined('TYPO3') || die();
 
 // add folder icon
 $GLOBALS['TCA']['pages']['columns']['module']['config']['items'][] = [
